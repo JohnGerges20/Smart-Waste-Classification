@@ -175,11 +175,12 @@ flutter pub get
 flutter run
 ```
 
-## 👨‍💻 Developer
+## 👨‍💻 Author
 
 **John Gerges**
 
-GitHub: [JohnGerges20](https://github.com/JohnGerges20)
+- GitHub: [JohnGerges20](https://github.com/JohnGerges20)
+- Email: [johngwanes@gmail.com](mailto:johngwanes@gmail.com)
 
 ---
 
