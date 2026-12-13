@@ -21,27 +21,27 @@ Smart Waste helps users identify different types of waste by uploading an image 
 <table>
   <tr>
     <td align="center"><b>Welcome Page</b></td>
-    <td align="center"><b>Home Page</b></td>
-  </tr>
-  <tr>
-    <td align="center"><img src="screenshots/welcome.jpg" width="220"></td>
-    <td align="center"><img src="screenshots/home_top.jpg" width="220"></td>
-  </tr>
-  <tr>
-    <td align="center"><b>Home Page - Categories</b></td>
-    <td align="center"><b>Classification Page</b></td>
-  </tr>
-  <tr>
-    <td align="center"><img src="screenshots/home_bottom.jpg" width="220"></td>
-    <td align="center"><img src="screenshots/classification_top.jpg" width="220"></td>
-  </tr>
-  <tr>
-    <td align="center"><b>Classification Result</b></td>
     <td align="center"><b>Recycling Guide</b></td>
   </tr>
   <tr>
-    <td align="center"><img src="screenshots/classification_result.jpg" width="220"></td>
+    <td align="center"><img src="screenshots/welcome.jpg" width="220"></td>
     <td align="center"><img src="screenshots/recycling_guide.jpg" width="220"></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Home Page - Top</b></td>
+    <td align="center"><b>Home Page - Categories</b></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="screenshots/home_top.jpg" width="220"></td>
+    <td align="center"><img src="screenshots/home_bottom.jpg" width="220"></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Classification Page</b></td>
+    <td align="center"><b>Classification Result</b></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="screenshots/classification_top.jpg" width="220"></td>
+    <td align="center"><img src="screenshots/classification_result.jpg" width="220"></td>
   </tr>
 </table>
 
