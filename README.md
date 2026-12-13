@@ -18,21 +18,32 @@ Smart Waste helps users identify different types of waste by uploading an image 
 
 ## 📸 Screenshots
 
-### Welcome Page
-![Welcome Page](screenshots/welcome.jpg)
-
-### Home Page
-| Home - Top | Home - Categories |
-|---|---|
-| ![Home Top](screenshots/home_top.jpg) | ![Home Bottom](screenshots/home_bottom.jpg) |
-
-### Classification Page
-| Image Selection | Classification Result |
-|---|---|
-| ![Classification](screenshots/classification_top.jpg) | ![Classification Result](screenshots/classification_result.jpg) |
-
-### Recycling Guide
-![Recycling Guide](screenshots/recycling_guide.jpg)
+<table>
+  <tr>
+    <td align="center"><b>Welcome Page</b></td>
+    <td align="center"><b>Home Page</b></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="screenshots/welcome.jpg" width="220"></td>
+    <td align="center"><img src="screenshots/home_top.jpg" width="220"></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Home Page - Categories</b></td>
+    <td align="center"><b>Classification Page</b></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="screenshots/home_bottom.jpg" width="220"></td>
+    <td align="center"><img src="screenshots/classification_top.jpg" width="220"></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Classification Result</b></td>
+    <td align="center"><b>Recycling Guide</b></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="screenshots/classification_result.jpg" width="220"></td>
+    <td align="center"><img src="screenshots/recycling_guide.jpg" width="220"></td>
+  </tr>
+</table>
 
 ## 🛠️ Technologies & Packages
 
