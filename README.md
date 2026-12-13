@@ -1,314 +1,179 @@
-\# Smart Waste Classification ♻️
-
-
+# Smart Waste Classification ♻️
 
 A Flutter mobile application that uses Artificial Intelligence to classify waste materials and provide recycling guidance.
 
-
-
-\## 📱 About the Project
-
-
+## 📱 About the Project
 
 Smart Waste helps users identify different types of waste by uploading an image from their gallery. The application uses a trained TensorFlow Lite model to predict the waste category and provides recycling information to encourage responsible waste management.
 
+## ✨ Features
 
+- **User Onboarding:** Enter and save your name for a personalized experience.
+- **Waste Classification:** Select an image from your gallery and classify it using an on-device AI model.
+- **Six Waste Categories:** Cardboard, Glass, Metal, Paper, Plastic, and Trash.
+- **Prediction Confidence:** Display the predicted category and confidence score.
+- **Recycling Guide:** Retrieve recycling information related to the detected waste category.
+- **Offline Caching:** Save previously retrieved recycling information locally.
+- **Persistent Data:** Store user information and app preferences using SharedPreferences.
 
-\## ✨ Features
+## 📸 Screenshots
 
+### Welcome Page
+![Welcome Page](screenshots/welcome.jpg)
 
+### Home Page
+| Home - Top | Home - Categories |
+|---|---|
+| ![Home Top](screenshots/home_top.jpg) | ![Home Bottom](screenshots/home_bottom.jpg) |
 
-\- \*\*User Onboarding:\*\* Enter and save your name for a personalized experience.
+### Classification Page
+| Image Selection | Classification Result |
+|---|---|
+| ![Classification](screenshots/classification_top.jpg) | ![Classification Result](screenshots/classification_result.jpg) |
 
-\- \*\*Waste Classification:\*\* Select an image from your gallery and classify it using an on-device AI model.
+### Recycling Guide
+![Recycling Guide](screenshots/recycling_guide.jpg)
 
-\- \*\*Six Waste Categories:\*\* Cardboard, Glass, Metal, Paper, Plastic, and Trash.
+## 🛠️ Technologies & Packages
 
-\- \*\*Prediction Confidence:\*\* Display the predicted category and confidence score.
+- **Flutter & Dart** – Mobile application development.
+- **TensorFlow Lite** – On-device image classification.
+- **tflite_core** – Running the trained TensorFlow Lite model.
+- **Dio** – API communication.
+- **Wikipedia REST API** – Retrieving recycling information.
+- **flutter_riverpod** – State management.
+- **go_router** – Navigation and route protection.
+- **image_picker** – Selecting images from the gallery.
+- **shared_preferences** – Local data persistence.
+- **image** – Image processing before classification.
 
-\- \*\*Recycling Guide:\*\* Retrieve recycling information related to the detected waste category.
-
-\- \*\*Offline Caching:\*\* Save previously retrieved recycling information locally.
-
-\- \*\*Persistent Data:\*\* Store user information and app preferences using SharedPreferences.
-
-
-
-\## 🛠️ Technologies \& Packages
-
-
-
-\- \*\*Flutter \& Dart\*\* – Mobile application development.
-
-\- \*\*TensorFlow Lite\*\* – On-device image classification.
-
-\- \*\*tflite\_core\*\* – Running the trained TensorFlow Lite model.
-
-\- \*\*Dio\*\* – API communication.
-
-\- \*\*Wikipedia REST API\*\* – Retrieving recycling information.
-
-\- \*\*flutter\_riverpod\*\* – State management.
-
-\- \*\*go\_router\*\* – Navigation and route protection.
-
-\- \*\*image\_picker\*\* – Selecting images from the gallery.
-
-\- \*\*shared\_preferences\*\* – Local data persistence.
-
-\- \*\*image\*\* – Image processing before classification.
-
-
-
-\## 🧠 AI Model
-
-
+## 🧠 AI Model
 
 The application includes a trained TensorFlow Lite image classification model.
 
-
-
 It recognizes six categories:
 
-
-
-1\. Cardboard
-
-2\. Glass
-
-3\. Metal
-
-4\. Paper
-
-5\. Plastic
-
-6\. Trash
-
-
+1. Cardboard
+2. Glass
+3. Metal
+4. Paper
+5. Plastic
+6. Trash
 
 The model runs locally on the device, allowing image classification without requiring an external prediction API.
 
-
-
-\## 📂 Project Structure
-
-
+## 📂 Project Structure
 
 ```text
-
-smart\_waste\_app/
-
+smart_waste_app/
 │
-
 ├── assets/
-
-│   ├── app\_icon/
-
-│   │   └── app\_icon.png
-
+│   ├── app_icon/
+│   │   └── app_icon.png
 │   ├── images/
-
 │   │   ├── cardboard.jpg
-
 │   │   ├── Glass.jpg
-
 │   │   ├── Metal.jpg
-
 │   │   ├── Paper.jpg
-
 │   │   ├── Plastic.jpg
-
 │   │   └── Trash.jpg
-
 │   └── models/
-
-│       ├── class\_names.json
-
-│       └── waste\_model.tflite
-
+│       ├── class_names.json
+│       └── waste_model.tflite
 │
-
+├── screenshots/
+│   ├── welcome.jpg
+│   ├── home_top.jpg
+│   ├── home_bottom.jpg
+│   ├── classification_top.jpg
+│   ├── classification_result.jpg
+│   └── recycling_guide.jpg
+│
 ├── lib/
-
 │   ├── models/
-
-│   │   └── recycling\_guide.dart
-
-│   │
-
+│   │   └── recycling_guide.dart
 │   ├── providers/
-
-│   │   └── recycling\_guide\_provider.dart
-
-│   │
-
+│   │   └── recycling_guide_provider.dart
 │   ├── routes/
-
-│   │   └── app\_router.dart
-
-│   │
-
+│   │   └── app_router.dart
 │   ├── screens/
-
-│   │   ├── welcome\_page.dart
-
-│   │   ├── home\_page.dart
-
-│   │   ├── classification\_page.dart
-
-│   │   └── recycling\_guide\_page.dart
-
-│   │
-
+│   │   ├── welcome_page.dart
+│   │   ├── home_page.dart
+│   │   ├── classification_page.dart
+│   │   └── recycling_guide_page.dart
 │   ├── services/
-
-│   │   ├── recycling\_guide\_service.dart
-
-│   │   └── waste\_classifier.dart
-
-│   │
-
+│   │   ├── recycling_guide_service.dart
+│   │   └── waste_classifier.dart
 │   └── main.dart
-
 │
-
-├── android/                  # Android platform files
-
-├── ios/                      # iOS platform files
-
-├── test/                     # Application tests
-
+├── android/
+├── ios/
+├── test/
 │
-
-├── analysis\_options.yaml     # Dart and Flutter lint rules
-
-├── pubspec.yaml              # Project configuration and dependencies
-
-├── pubspec.lock              # Locked dependency versions
-
-├── .gitignore                # Git ignored files
-
-├── .metadata                 # Flutter project metadata
-
-└── README.md                 # Project documentation
-
+├── analysis_options.yaml
+├── pubspec.yaml
+├── pubspec.lock
+├── .gitignore
+├── .metadata
+└── README.md
 ```
 
-
-
-\### Main Components
-
-
+### Main Components
 
 | Component | Responsibility |
-
 |---|---|
-
 | `main.dart` | Application entry point and provider initialization. |
-
-| `models/recycling\_guide.dart` | Defines the recycling guide data model. |
-
-| `providers/recycling\_guide\_provider.dart` | Manages recycling guide state using Riverpod. |
-
-| `routes/app\_router.dart` | Handles navigation and route protection using GoRouter. |
-
+| `models/recycling_guide.dart` | Defines the recycling guide data model. |
+| `providers/recycling_guide_provider.dart` | Manages recycling guide state using Riverpod. |
+| `routes/app_router.dart` | Handles navigation and route protection using GoRouter. |
 | `screens/` | Contains the Welcome, Home, Classification, and Recycling Guide screens. |
-
-| `services/waste\_classifier.dart` | Handles image classification using the local TensorFlow Lite model. |
-
-| `services/recycling\_guide\_service.dart` | Handles API requests for recycling information. |
-
+| `services/waste_classifier.dart` | Handles image classification using the local TensorFlow Lite model. |
+| `services/recycling_guide_service.dart` | Handles API requests for recycling information. |
 | `assets/models/` | Stores the trained AI model and its class labels. |
-
 | `assets/images/` | Contains images representing the six waste categories. |
+| `assets/app_icon/` | Contains the application icon. |
+| `screenshots/` | Contains application screenshots for documentation. |
 
-| `assets/app\_icon/` | Contains the application icon. |
+## 🚀 Getting Started
 
+### Prerequisites
 
+- Flutter SDK
+- Dart SDK
+- Android Studio or Visual Studio Code
 
-\## 🚀 Getting Started
+### Installation
 
-
-
-\### Prerequisites
-
-
-
-\- Flutter SDK
-
-\- Dart SDK
-
-\- Android Studio or Visual Studio Code
-
-
-
-\### Installation
-
-
-
-1\. Clone the repository:
-
-
+1. Clone the repository:
 
 ```bash
-
 git clone https://github.com/JohnGerges20/Smart-Waste-Classification.git
-
 ```
 
-
-
-2\. Navigate to the project directory:
-
-
+2. Navigate to the project directory:
 
 ```bash
-
 cd Smart-Waste-Classification
-
 ```
 
-
-
-3\. Install dependencies:
-
-
+3. Install dependencies:
 
 ```bash
-
 flutter pub get
-
 ```
 
-
-
-4\. Run the application:
-
-
+4. Run the application:
 
 ```bash
-
 flutter run
-
 ```
 
+## 👨‍💻 Developer
 
+**John Gerges**
 
-\## 👨‍💻 Developer
+GitHub: [JohnGerges20](https://github.com/JohnGerges20)
 
+---
 
-
-\*\*John Gerges\*\*
-
-
-
-GitHub: \[JohnGerges20](https://github.com/JohnGerges20)
-
-
-
-\---
-
-
-
-\*Building a cleaner and greener future through technology.\* 🌱
-
+*Building a cleaner and greener future through technology.* 🌱
