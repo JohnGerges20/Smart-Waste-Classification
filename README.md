@@ -25,9 +25,9 @@ Smart Waste helps users identify different types of waste by uploading an image 
     <td align="center"><b>Classification Page</b></td>
   </tr>
   <tr>
-    <td align="center"><img src="screenshots/welcome.jpg" width="190"></td>
-    <td align="center"><img src="screenshots/home_top.jpg" width="190"></td>
-    <td align="center"><img src="screenshots/classification_top.jpg" width="190"></td>
+    <td align="center"><img src="screenshots/welcome.jpg" width="210"></td>
+    <td align="center"><img src="screenshots/home_top.jpg" width="210"></td>
+    <td align="center"><img src="screenshots/classification_top.jpg" width="210"></td>
   </tr>
   <tr>
     <td align="center"><b>Recycling Guide</b></td>
@@ -35,9 +35,9 @@ Smart Waste helps users identify different types of waste by uploading an image 
     <td align="center"><b>Classification Result</b></td>
   </tr>
   <tr>
-    <td align="center"><img src="screenshots/recycling_guide.jpg" width="190"></td>
-    <td align="center"><img src="screenshots/home_bottom.jpg" width="190"></td>
-    <td align="center"><img src="screenshots/classification_result.jpg" width="190"></td>
+    <td align="center"><img src="screenshots/recycling_guide.jpg" width="210"></td>
+    <td align="center"><img src="screenshots/home_bottom.jpg" width="210"></td>
+    <td align="center"><img src="screenshots/classification_result.jpg" width="210"></td>
   </tr>
 </table>
 
