@@ -74,6 +74,9 @@ The model runs locally on the device, allowing image classification without requ
 ```text
 smart_waste_app/
 │
+├── Model/
+│   └── Smart_Waste_Classification.ipynb
+│
 ├── assets/
 │   ├── app_icon/
 │   │   └── app_icon.png
